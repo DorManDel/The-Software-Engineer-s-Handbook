@@ -11,6 +11,7 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "_site"
 ALLOWLIST = (
     "index.html",
+    "labs/kmeans/index.html",
     "styles.css",
     "src/app.mjs",
     "src/terminal-engine.mjs",
