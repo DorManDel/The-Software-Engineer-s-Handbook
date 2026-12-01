@@ -51,6 +51,10 @@ cc -std=c17 -Wall -Wextra -Wpedantic -Werror pilot/labs/pointer_demo.c -o /tmp/p
 4. Public source links are metadata references, not permission to redistribute course PDFs or copy third-party teaching material.
 5. The pilot C chapter is a draft requiring full technical review, reference checks, beginner tests and device testing before a production release.
 
+## Interactive learning labs
+
+See [Lab Standard](docs/LAB_STANDARD.md) and [Lab Decisions](docs/LAB_DECISIONS.md) for the proposed reusable teaching and visual contract. The K-Means lab is available at `labs/kmeans/`; earlier Applied ML topics are backlog items.
+
 ## Progress & next steps
 
 See `docs/PILOT_PLAN.md`, `docs/PCM_INTEGRATION.md`, and `docs/TERMINAL_ACADEMY.md`. The next learning module expands the virtual shell with process concepts (`fork`/`exec`/FDs) as *visual state machines*, followed by a controlled optional local companion for real WSL practice.
