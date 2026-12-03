@@ -12,6 +12,9 @@ OUT = ROOT / "_site"
 ALLOWLIST = (
     "index.html",
     "labs/kmeans/index.html",
+    "labs/clustering/index.html",
+    "labs/clustering/engine.mjs",
+    "labs/clustering/ui.mjs",
     "styles.css",
     "src/app.mjs",
     "src/terminal-engine.mjs",

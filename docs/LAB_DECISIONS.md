@@ -11,3 +11,6 @@ Status: owner requested direction; implementation details proposed for review.
 | LAB-006 | K-Means is the first Applied ML lab; Naive Bayes, Version Space and Decision Trees are backlog candidates. | Reuse earlier learning without delaying submissions. | Proposed order |
 
 See [Interactive Learning Lab Standard](LAB_STANDARD.md) for acceptance criteria. No PCM synchronization is implied by this file.
+
+## Clustering preview checkpoint (2026-12-03)
+LAB-007 (proposed): use a single shared clustering explorer for DBSCAN, HAC, Bisecting K-Means and Buckshot. Keep existing K-Means unchanged. Small synthetic fixture and two arcs enable comparisons; the DBSCAN convention counts the point itself. Use a separate pure engine and UI, explicit publication allowlist, and test fixtures. Review pending; no PCM sync implied.

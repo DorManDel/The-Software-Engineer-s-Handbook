@@ -38,3 +38,6 @@ A beginner can explain the mechanism, follow a small example, inspect inputs/out
 | Future course topics | Apply the contract where a meaningful interactive example exists |
 
 Keep the first version small: finish the academic task first; build a focused reusable lab, not a separate large project for every exercise.
+
+## Clustering preview (2026-12-03)
+`labs/clustering/` adds four modes: DBSCAN with an inspectable neighborhood and queue, HAC with three linkage options, Bisecting K-Means with SSE selection, and Buckshot with sample → HAC → centroid → Lloyd steps. Public synthetic fixtures only. Review and browser/device checks remain required before publication.
