@@ -53,7 +53,7 @@ cc -std=c17 -Wall -Wextra -Wpedantic -Werror pilot/labs/pointer_demo.c -o /tmp/p
 
 ## Interactive learning labs
 
-See [Lab Standard](docs/LAB_STANDARD.md) and [Lab Decisions](docs/LAB_DECISIONS.md) for the proposed reusable teaching and visual contract. The K-Means lab is available at `labs/kmeans/`; earlier Applied ML topics are backlog items.
+See [Lab Standard](docs/LAB_STANDARD.md) and [Lab Decisions](docs/LAB_DECISIONS.md) for the proposed reusable teaching and visual contract. The K-Means lab is available at `labs/kmeans/`; the new `labs/clustering/` preview covers DBSCAN, HAC, Bisecting K-Means and Buckshot with live synthetic datasets. Earlier supervised Applied ML topics are backlog items.
 
 ## Progress & next steps
 
