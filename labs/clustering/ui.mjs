@@ -45,8 +45,8 @@ function render(){
  P.forEach((p,j)=>{
    const x=px(p.x),y=py(p.y),label=s.labels[j],fill=color(label),type=d&&s.visited.includes(j)?s.types[j]:null;
    if(highlight.includes(j)||focus===j)add("circle",{cx:x,cy:y,r:15,fill:"none",stroke:"#ffe08c","stroke-width":2});
-   if(type==="border")add("rect",{x:x-6,y:y-6,width:12,height:12,fill,stroke:"#fff","stroke-width":1});
-   else if(label===-1)add("path",{d:"M"+(x-6)+","+(y-6)+" l12,12 m0,-12 l-12,12",stroke:fill,"stroke-width":3});
+   if(label===-1)add("path",{d:"M"+(x-6)+","+(y-6)+" l12,12 m0,-12 l-12,12",stroke:fill,"stroke-width":3});
+   else if(type==="border")add("rect",{x:x-6,y:y-6,width:12,height:12,fill,stroke:"#fff","stroke-width":1});
    else add("circle",{cx:x,cy:y,r:type==="core"?8:6,fill,stroke:"#111522","stroke-width":1});
    if(P.length<=10||focus===j)add("text",{x:x+10,y:y-10,fill:"#edf0fa","font-size":12},p.id);
    const hit=add("circle",{cx:x,cy:y,r:14,fill:"transparent",role:"button",tabindex:0,"aria-label":p.id+"; "+(label===null?"unassigned":label===-1?"noise":"cluster "+label)});
