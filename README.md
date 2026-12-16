@@ -53,7 +53,7 @@ cc -std=c17 -Wall -Wextra -Wpedantic -Werror pilot/labs/pointer_demo.c -o /tmp/p
 
 ## Interactive learning labs
 
-See [Lab Standard](docs/LAB_STANDARD.md) and [Lab Decisions](docs/LAB_DECISIONS.md) for the proposed reusable teaching and visual contract. The K-Means lab is available at `labs/kmeans/`; earlier Applied ML topics are backlog items.
+See [Lab Standard](docs/LAB_STANDARD.md) and [Lab Decisions](docs/LAB_DECISIONS.md) for the proposed reusable teaching and visual contract. The [Machine Learning Labs catalog](labs/ml/) links the existing K-Means lab and the new SVM preview. See [ML roadmap and handoff](docs/ML_LABS_ROADMAP.md) for the remaining topics and review gates.
 
 ## Progress & next steps
 
@@ -83,3 +83,4 @@ python3 scripts/build_pages.py
 cd _site
 python3 -m http.server 8000
 ```
+
