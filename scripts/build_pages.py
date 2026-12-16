@@ -12,6 +12,11 @@ OUT = ROOT / "_site"
 ALLOWLIST = (
     "index.html",
     "labs/kmeans/index.html",
+    "labs/ml/index.html",
+    "labs/ml/lab.css",
+    "labs/svm/index.html",
+    "labs/svm/app.mjs",
+    "labs/svm/engine.mjs",
     "styles.css",
     "src/app.mjs",
     "src/terminal-engine.mjs",
@@ -47,3 +52,4 @@ if __name__ == "__main__":
     except Exception as error:
         print(f"ERROR: {error}", file=sys.stderr)
         raise
+
